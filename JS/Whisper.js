@@ -983,7 +983,6 @@ function main(config) {
     "RULE-SET,Youtube_Domain,YouTube",
 
     // Netflix
-    "RULE-SET,Netflix,Netflix",
     "RULE-SET,Netflix_Domain,Netflix",
 
     // Disney+
@@ -1024,9 +1023,7 @@ function main(config) {
     "DOMAIN-SUFFIX,gemini.googleusercontent.com,Gemini",
 
     // Anthropic Claude
-    "RULE-SET,Anthropic,Claude",
     "RULE-SET,Anthropic_Domain,Claude",
-    "RULE-SET,Anthropic_IP,Claude",
     "DOMAIN-SUFFIX,claude.ai,Claude",
     "DOMAIN-SUFFIX,anthropic.com,Claude",
     "DOMAIN-SUFFIX,claudeusercontent.com,Claude",
@@ -1078,14 +1075,12 @@ function main(config) {
     "RULE-SET,iCloud,iCloud",
 
     // Apple
-    "RULE-SET,Apple,Apple",
     "RULE-SET,Apple_Domain,Apple",
 
     // Amazon
     "RULE-SET,Amazon_Domain,Amazon",
 
     // Google
-    "RULE-SET,Google,Google",
     "RULE-SET,Google_Domain,Google",
     "DOMAIN-KEYWORD,google,Google",
     "DOMAIN-SUFFIX,googleapis.com,Google",
@@ -1101,9 +1096,7 @@ function main(config) {
     "DOMAIN-SUFFIX,twtrdns.net,X",
 
     // Telegram
-    "RULE-SET,Telegram,Telegram",
     "RULE-SET,Telegram_Domain,Telegram",
-    "RULE-SET,Telegram_IP,Telegram",
     "IP-CIDR,91.108.4.0/22,Telegram,no-resolve",
     "IP-CIDR,91.108.8.0/22,Telegram,no-resolve",
     "IP-CIDR,91.108.12.0/22,Telegram,no-resolve",
@@ -1137,13 +1130,7 @@ function main(config) {
   // ============================================================
 
   fixed["rule-providers"] = {
-    "Apple": {
-      "type": "http",
-      "behavior": "classical",
-      "format": "yaml",
-      "interval": 86400,
-      "url": "https://magicrule.pages.dev/data/_shared/artifacts/Apple_classical-rest_b2adb0dcf08c81dc.yaml"
-    },
+
     "Apple_Domain": {
       "type": "http",
       "behavior": "domain",
@@ -1157,7 +1144,7 @@ function main(config) {
       "behavior": "domain",
       "format": "mrs",
       "interval": 86400,
-      "url": "https://magicrule.pages.dev/data/_shared/artifacts/iCloud_domain-mrs_e744848b935bbd23.mrs"
+      "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/icloud.mrs"
     },
 
     "Advertising": {
@@ -1219,15 +1206,7 @@ function main(config) {
       "behavior": "domain",
       "format": "mrs",
       "interval": 86400,
-      "url": "https://magicrule.pages.dev/data/_shared/artifacts/OpenAI_domain-mrs_fadf486f6b825017.mrs"
-    },
-    
-    "Anthropic": {
-      "type": "http",
-      "behavior": "classical",
-      "format": "yaml",
-      "interval": 86400,
-      "url": "https://magicrule.pages.dev/data/_shared/artifacts/Anthropic_classical-rest_110041703b11ecf4.yaml"
+      "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/openai.mrs"
     },
 
     "Anthropic_Domain": {
@@ -1235,15 +1214,7 @@ function main(config) {
       "behavior": "domain",
       "format": "mrs",
       "interval": 86400,
-      "url": "https://magicrule.pages.dev/data/_shared/artifacts/Anthropic_domain-mrs_df6512db07edff18.mrs"
-    },
-
-    "Anthropic_IP": {
-      "type": "http",
-      "behavior": "ipcidr",
-      "format": "mrs",
-      "interval": 86400,
-      "url": "https://magicrule.pages.dev/data/_shared/artifacts/Anthropic_ipcidr-mrs_c7d968da97972833.mrs"
+      "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/anthropic.mrs"
     },
 
     "Gemini": {
@@ -1251,15 +1222,7 @@ function main(config) {
       "behavior": "classical",
       "format": "yaml",
       "interval": 86400,
-      "url": "https://magicrule.pages.dev/data/_shared/artifacts/Gemini_classical_5cce94bda31ad8d5.yaml"
-    },
-
-    "Google": {
-      "type": "http",
-      "behavior": "classical",
-      "format": "yaml",
-      "interval": 86400,
-      "url": "https://magicrule.pages.dev/data/_shared/artifacts/Google_classical-rest_bac5fc473d665b26.yaml"
+      "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/google-gemini.mrs"
     },
 
     "Google_Domain": {
@@ -1267,7 +1230,7 @@ function main(config) {
       "behavior": "domain",
       "format": "mrs",
       "interval": 86400,
-      "url": "https://magicrule.pages.dev/data/_shared/artifacts/Google_domain-mrs_bf3ab049cabc9d56.mrs"
+      "url": "https://raw.githubusercontent.com/kiki-rgb-00/kiki/main/MRS/Google_Domain.mrs"
     },
 
     "Youtube_Domain": {
@@ -1283,15 +1246,7 @@ function main(config) {
       "behavior": "domain",
       "format": "mrs",
       "interval": 86400,
-      "url": "https://magicrule.pages.dev/data/_shared/artifacts/Amazon_domain-mrs_4a6c32e895a0946e.mrs"
-    },
-
-    "Netflix": {
-      "type": "http",
-      "behavior": "classical",
-      "format": "yaml",
-      "interval": 86400,
-      "url": "https://magicrule.pages.dev/data/_shared/artifacts/Netflix_classical-rest_0f95e4fd9944542b.yaml"
+      "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/amazon.mrs"
     },
 
     "Netflix_Domain": {
@@ -1299,7 +1254,7 @@ function main(config) {
       "behavior": "domain",
       "format": "mrs",
       "interval": 86400,
-      "url": "https://magicrule.pages.dev/data/_shared/artifacts/Netflix_domain-mrs_e186b4515be192fe.mrs"
+      "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/netflix.mrs"
     },
 
     "Spotify_Domain": {
@@ -1307,7 +1262,7 @@ function main(config) {
       "behavior": "domain",
       "format": "mrs",
       "interval": 86400,
-      "url": "https://magicrule.pages.dev/data/_shared/artifacts/Spotify_domain-mrs_41ab1792bfc28985.mrs"
+      "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/spotify.mrs"
     },
 
     "TikTok_Domain": {
@@ -1315,7 +1270,7 @@ function main(config) {
       "behavior": "domain",
       "format": "mrs",
       "interval": 86400,
-      "url": "https://magicrule.pages.dev/data/_shared/artifacts/TikTok_domain-mrs_48fd44c890a0784e.mrs"
+      "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/tiktok.mrs"
     },
 
     "Microsoft": {
@@ -1336,10 +1291,10 @@ function main(config) {
 
     "Facebook": {
       "type": "http",
-      "behavior": "classical",
-      "format": "yaml",
+      "behavior": "domain",
+      "format": "mrs",
       "interval": 86400,
-      "url": "https://magicrule.pages.dev/data/_shared/artifacts/Facebook_classical-rest_29f7afa153d0d58f.yaml"
+      "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/facebook.mrs"
     },
 
     "Meta_Domain": {
@@ -1355,7 +1310,7 @@ function main(config) {
       "behavior": "domain",
       "format": "mrs",
       "interval": 86400,
-      "url": "https://magicrule.pages.dev/data/_shared/artifacts/Instagram_domain-mrs_4e9bcf7287f125ac.mrs"
+      "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/instagram.mrs"
     },
 
     "WhatsApp_Domain": {
@@ -1363,15 +1318,7 @@ function main(config) {
       "behavior": "domain",
       "format": "mrs",
       "interval": 86400,
-      "url": "https://magicrule.pages.dev/data/_shared/artifacts/Whatsapp_domain-mrs_44f7a8ecf6dc7e33.mrs"
-    },
-
-    "Telegram": {
-      "type": "http",
-      "behavior": "classical",
-      "format": "yaml",
-      "interval": 86400,
-      "url": "https://magicrule.pages.dev/data/_shared/artifacts/Telegram_classical-rest_a10ac54bdba75cfe.yaml"
+      "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/whatsapp.mrs"
     },
 
     "Telegram_Domain": {
@@ -1379,15 +1326,7 @@ function main(config) {
       "behavior": "domain",
       "format": "mrs",
       "interval": 86400,
-      "url": "https://magicrule.pages.dev/data/_shared/artifacts/Telegram_domain-mrs_da57f262d121afe2.mrs"
-    },
-
-    "Telegram_IP": {
-      "type": "http",
-      "behavior": "ipcidr",
-      "format": "mrs",
-      "interval": 86400,
-      "url": "https://magicrule.pages.dev/data/_shared/artifacts/Telegram_ipcidr-mrs_9f9c7386571fe662.mrs"
+      "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/telegram.mrs"
     },
 
     "Grok_Domain": {
@@ -1411,7 +1350,7 @@ function main(config) {
       "behavior": "domain",
       "format": "mrs",
       "interval": 86400,
-      "url": "https://magicrule.pages.dev/data/_shared/artifacts/Twitch_domain-mrs_449a5e8084acdd99.mrs"
+      "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/twitch.mrs"
     },
 
     "Line_Domain": {
@@ -1419,7 +1358,7 @@ function main(config) {
       "behavior": "domain",
       "format": "mrs",
       "interval": 86400,
-      "url": "https://magicrule.pages.dev/data/_shared/artifacts/Line_domain-mrs_825f50af92b53c9a.mrs"
+      "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/line.mrs"
     },
 
     "GitHub_Domain": {
@@ -1435,7 +1374,7 @@ function main(config) {
       "behavior": "domain",
       "format": "mrs",
       "interval": 86400,
-      "url": "https://magicrule.pages.dev/data/_shared/artifacts/Emby_domain-mrs_2f9d44394facab13.mrs"
+      "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/emby.mrs"
     }
   };
 
