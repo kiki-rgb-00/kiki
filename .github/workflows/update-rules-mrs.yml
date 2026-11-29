@@ -44,7 +44,6 @@ jobs:
 
       # =========================
       # Install PyYAML
-      # Required by ChinaMax filtering
       # =========================
 
       - name: Install PyYAML
@@ -167,6 +166,115 @@ jobs:
             domain yaml \
             .tmp/rules/ChinaMax_Domain.yaml \
             MRS/ChinaMax_Domain.mrs
+
+      # =========================
+      # Google Domain
+      # Source: MetaCubeX/meta-rules-dat
+      #
+      # Download google.yaml
+      # Remove YouTube-related domains
+      # Preserve shared Google domains
+      # Convert YAML -> MRS
+      # =========================
+
+      - name: Download Google Domain
+        run: |
+          wget -O .tmp/rules/Google.yaml \
+            https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/google.yaml
+
+      # =========================
+      # Remove YouTube-related Domains
+      #
+      # Remove:
+      # 1. All domains containing "youtube"
+      # 2. yt.be
+      # 3. youtu.be
+      # 4. ytimg.com
+      # 5. googlevideo.com
+      # 6. yt3.googleusercontent.com
+      #
+      # Preserve ggpht.com because it is
+      # shared by Google services.
+      # =========================
+
+      - name: Remove YouTube Domains from Google
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          import yaml
+
+          path = Path(".tmp/rules/Google.yaml")
+
+          targets = {
+              "yt.be",
+              "youtu.be",
+              "ytimg.com",
+              "googlevideo.com",
+              "yt3.googleusercontent.com",
+          }
+
+          data = yaml.safe_load(path.read_text(encoding="utf-8"))
+
+          if not isinstance(data, dict) or not isinstance(data.get("payload"), list):
+              raise ValueError("Unexpected Google YAML structure: payload list not found")
+
+          output = []
+          removed = []
+
+          for rule in data["payload"]:
+              if not isinstance(rule, str):
+                  output.append(rule)
+                  continue
+
+              domain = rule.strip().lower().rstrip(".")
+
+              if domain.startswith("+."):
+                  domain = domain[2:]
+
+              is_youtube = (
+                  "youtube" in domain
+                  or any(
+                      domain == target or domain.endswith("." + target)
+                      for target in targets
+                  )
+              )
+
+              if is_youtube:
+                  removed.append(rule)
+                  continue
+
+              output.append(rule)
+
+          data["payload"] = output
+
+          path.write_text(
+              yaml.safe_dump(
+                  data,
+                  allow_unicode=True,
+                  sort_keys=False
+              ),
+              encoding="utf-8"
+          )
+
+          print("Removed YouTube-related domains from Google:")
+          for rule in removed:
+              print(f"  REMOVE {rule}")
+
+          print(f"Total removed: {len(removed)}")
+          print(f"Remaining rules: {len(output)}")
+          PY
+
+      # =========================
+      # Convert Google Domain
+      # YAML -> MRS
+      # =========================
+
+      - name: Convert Google Domain
+        run: |
+          ./mihomo convert-ruleset \
+            domain yaml \
+            .tmp/rules/Google.yaml \
+            MRS/Google_Domain.mrs
 
       # =========================
       # Remove temporary build files
