@@ -1,0 +1,28 @@
+# Grok / xAI domain rules
+# Sources:
+# - v2fly/domain-list-community (xai)
+# - TannayeJ/ai-vendor-rules (generated Grok rules)
+# - Cursor sign-in domain documentation (Grok account/content domains)
+# Domain-only rules for Mihomo -> MRS conversion.
+payload:
+  # Main Grok and xAI services
+  - 'full:grok.com'
+  - '.grok.com'
+  - 'full:x.ai'
+  - '.x.ai'
+
+  # Grok-related independent domains
+  - 'full:grok.x.com'
+  - '.grok.x.com'
+  - 'full:grokbot.com'
+  - '.grokbot.com'
+  - 'full:grokipedia.com'
+  - '.grokipedia.com'
+  - 'full:grokusercontent.com'
+  - '.grokusercontent.com'
+  - 'full:grok-sandbox.com'
+  - '.grok-sandbox.com'
+  - 'full:groksupport.com'
+  - '.groksupport.com'
+  - 'full:groktpcontent.com'
+  - '.groktpcontent.com'
