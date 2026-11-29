@@ -1219,8 +1219,8 @@ function main(config) {
 
     "Gemini": {
       "type": "http",
-      "behavior": "classical",
-      "format": "yaml",
+      "behavior": "domain",
+      "format": "mrs",
       "interval": 86400,
       "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/google-gemini.mrs"
     },
