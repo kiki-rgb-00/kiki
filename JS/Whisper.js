@@ -953,6 +953,7 @@ function main(config) {
     "DOMAIN,hatch.metaaivm.com,Meta",
     "DOMAIN-SUFFIX,ilce.alicdn.com,DIRECT",
     "DOMAIN-SUFFIX,geminiweb-pa.clients6.google.com,Gemini",
+
     //下方为各类规则集误匹配规则
 
 
@@ -979,34 +980,7 @@ function main(config) {
     "DOMAIN-SUFFIX,ledger.com,🔘 PROXY-Gate",
 
     // YouTube
-    "DOMAIN-SUFFIX,youtube.com,YouTube",
-    "DOMAIN-SUFFIX,youtube,YouTube",
-    "DOMAIN-SUFFIX,youtu.be,YouTube",
-    "DOMAIN-SUFFIX,yt.be,YouTube",
-    // music.youtube.com 已由 youtube.com 覆盖
-    "DOMAIN-SUFFIX,googlevideo.com,YouTube",
-    "DOMAIN-SUFFIX,wide-youtube.l.google.com,YouTube",
-    "DOMAIN-SUFFIX,video.google.com,YouTube",
-    "DOMAIN-SUFFIX,yt-video-upload.l.google.com,YouTube",
-    "DOMAIN-SUFFIX,ytimg.com,YouTube",
-    "DOMAIN-SUFFIX,ytimg.l.google.com,YouTube",
-    "DOMAIN-SUFFIX,ggpht.com,YouTube",
-    "DOMAIN-SUFFIX,ggpht.cn,YouTube",
-    "DOMAIN,yt3.ggpht.com,YouTube",
-    "DOMAIN,yt3.googleusercontent.com,YouTube",
-    "DOMAIN-SUFFIX,youtubei.googleapis.com,YouTube",
-    "DOMAIN-SUFFIX,youtube.googleapis.com,YouTube",
-    "DOMAIN-SUFFIX,youtubeembeddedplayer.googleapis.com,YouTube",
-    "DOMAIN-SUFFIX,youtube-nocookie.com,YouTube",
-    "DOMAIN-SUFFIX,youtube-ui.l.google.com,YouTube",
-    "DOMAIN-SUFFIX,withyoutube.com,YouTube",
-    "DOMAIN-SUFFIX,youtubeeducation.com,YouTube",
-    "DOMAIN-SUFFIX,youtubekids.com,YouTube",
-    "DOMAIN-SUFFIX,youtubegaming.com,YouTube",
-    "DOMAIN-SUFFIX,youtubefanfest.com,YouTube",
-    "DOMAIN-SUFFIX,youtubego.com,YouTube",
-    "DOMAIN-SUFFIX,youtubemobilesupport.com,YouTube",
-    "DOMAIN-SUFFIX,ads.youtube.com,YouTube",
+    "RULE-SET,Youtube_Domain,YouTube",
 
     // Netflix
     "RULE-SET,Netflix,Netflix",
@@ -1063,7 +1037,7 @@ function main(config) {
 
     // Meta
     "RULE-SET,Facebook,Meta",
-    "RULE-SET,Facebook_Domain,Meta",
+    "RULE-SET,Meta_Domain,Meta",
     "RULE-SET,Instagram_Domain,Meta",
     "RULE-SET,WhatsApp_Domain,Meta",
     "DOMAIN-KEYWORD,whatsapp,Meta",
@@ -1170,7 +1144,6 @@ function main(config) {
       "interval": 86400,
       "url": "https://magicrule.pages.dev/data/_shared/artifacts/Apple_classical-rest_b2adb0dcf08c81dc.yaml"
     },
-
     "Apple_Domain": {
       "type": "http",
       "behavior": "domain",
@@ -1297,6 +1270,13 @@ function main(config) {
       "url": "https://magicrule.pages.dev/data/_shared/artifacts/Google_domain-mrs_bf3ab049cabc9d56.mrs"
     },
 
+    "Youtube_Domain": {
+      "type": "http",
+      "behavior": "domain",
+      "format": "mrs",
+      "interval": 86400,
+      "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/youtube.mrs"
+    },
 
     "Amazon_Domain": {
       "type": "http",
@@ -1343,7 +1323,7 @@ function main(config) {
       "behavior": "domain",
       "format": "mrs",
       "interval": 86400,
-      "url": "https://magicrule.pages.dev/data/_shared/artifacts/Microsoft_domain-mrs_da6a9c1ccdacd1d9.mrs"
+      "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/microsoft.mrs"
     },
 
     "Copilot_Domain": {
@@ -1362,12 +1342,12 @@ function main(config) {
       "url": "https://magicrule.pages.dev/data/_shared/artifacts/Facebook_classical-rest_29f7afa153d0d58f.yaml"
     },
 
-    "Facebook_Domain": {
+    "Meta_Domain": {
       "type": "http",
       "behavior": "domain",
       "format": "mrs",
       "interval": 86400,
-      "url": "https://magicrule.pages.dev/data/_shared/artifacts/Facebook_domain-mrs_34b1cdae86751d29.mrs"
+      "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/meta.mrs"
     },
 
     "Instagram_Domain": {
@@ -1447,7 +1427,7 @@ function main(config) {
       "behavior": "domain",
       "format": "mrs",
       "interval": 86400,
-      "url": "https://magicrule.pages.dev/data/_shared/artifacts/GitHub_domain-mrs_e6c22fb59671e56e.mrs"
+      "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/github.mrs"
     },
 
     "Emby": {
