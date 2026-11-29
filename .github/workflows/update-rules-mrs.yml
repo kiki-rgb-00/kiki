@@ -67,6 +67,38 @@ jobs:
             MRS/Copilot_Domain.mrs
 
       # =========================
+      # Grok
+      # =========================
+
+      - name: Download Grok Rules
+        run: |
+          wget -O .tmp/rules/Grok.yaml \
+            https://raw.githubusercontent.com/kiki-rgb-00/kiki/refs/heads/main/Safeguard/Grok.yaml
+
+      - name: Convert Grok Rules
+        run: |
+          ./mihomo convert-ruleset \
+            domain yaml \
+            .tmp/rules/Grok.yaml \
+            MRS/Grok_Domain.mrs
+
+      # =========================
+      # Emby
+      # =========================
+
+      - name: Download Emby Rules
+        run: |
+          wget -O .tmp/rules/Emby.yaml \
+            https://raw.githubusercontent.com/kiki-rgb-00/kiki/refs/heads/main/Safeguard/Emby.yaml
+
+      - name: Convert Emby Rules
+        run: |
+          ./mihomo convert-ruleset \
+            domain yaml \
+            .tmp/rules/Emby.yaml \
+            MRS/Emby_Domain.mrs
+
+      # =========================
       # ByteDance CN
       # =========================
 
