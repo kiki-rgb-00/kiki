@@ -653,13 +653,6 @@ function main(config) {
     "IP-CIDR,127.0.0.0/8,DIRECT,no-resolve",
     "GEOIP,LAN,DIRECT,no-resolve",
 
-    // 检测站点优先使用 🔘 PROXY-Gate，避免上游 ChinaMax 的宽泛分类覆盖。
-    "DOMAIN-SUFFIX,browserleaks.com,🔘 PROXY-Gate",
-    "DOMAIN-SUFFIX,browserleaks.net,🔘 PROXY-Gate",
-    "DOMAIN,whoami.akamai.net,🔘 PROXY-Gate",
-    "DOMAIN,whatismyip.akamai.com,🔘 PROXY-Gate",
-    "DOMAIN-SUFFIX,surfshark.com,🔘 PROXY-Gate",
-
     // Apple Push 必须在普通 Apple 规则之前
     "DOMAIN-SUFFIX,push.apple.com,Apple Push",
     "DOMAIN-KEYWORD,push-apple.com.akadns.net,Apple Push",
@@ -708,7 +701,7 @@ function main(config) {
     "DOMAIN-SUFFIX,ledger.com,🔘 PROXY-Gate",
 
     // YouTube
-    "RULE-SET,YouTube_Domain,YouTube",
+    "RULE-SET,Youtube_Domain,YouTube",
 
     // Netflix
     "RULE-SET,Netflix_Domain,Netflix",
