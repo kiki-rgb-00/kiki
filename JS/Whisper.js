@@ -959,12 +959,16 @@ function main(config) {
 
 
     // 广告 / 隐私
-    "RULE-SET,Advertising,REJECT",
-    "RULE-SET,Advertising_Domain,REJECT",
-    "RULE-SET,Advertising_iP,REJECT",
+    "RULE-SET,AWAvenue_Domain,REJECT",
     "RULE-SET,ACL4SSR_BanAD,REJECT",
+    "RULE-SET,ACL4SSR_BanEasyListChina,REJECT",
+    "RULE-SET,ACL4SSR_BanEasyListChina_IP,REJECT,no-resolve",
+    "RULE-SET,ACL4SSR_BanEasyList,REJECT",
+    "RULE-SET,ACL4SSR_BanEasyList_IP,REJECT,no-resolve",
+    "RULE-SET,ACL4SSR_BanEasyPrivacy,REJECT",
+    "RULE-SET,ACL4SSR_BanEasyPrivacy_IP,REJECT,no-resolve",
     "RULE-SET,ACL4SSR_BanProgramAD,REJECT",
-    "RULE-SET,ACL4SSR_BanProgramAD_iP,REJECT",
+    "RULE-SET,ACL4SSR_BanProgramAD_IP,REJECT,no-resolve",
     // 加密货币相关
     "DOMAIN-SUFFIX,aicoin.com,🔘 PROXY-Gate",
     "DOMAIN-SUFFIX,coinbase.com,🔘 PROXY-Gate",
