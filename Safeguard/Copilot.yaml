@@ -1,6 +1,6 @@
 # NAME: Copilot
 # AUTHOR: OpenAI
-# UPDATED: 2026-11-24
+# UPDATED: 2026-11-30
 # BEHAVIOR: domain
 # DESCRIPTION: Microsoft Copilot + GitHub Copilot
 #
@@ -18,14 +18,16 @@
 #   - Other AI providers and AI coding products
 #   - Generic cloud/CDN/telemetry domains without a Copilot-specific purpose
 #
-# Rule conversion:
-#   DOMAIN,example.com        -> full:example.com
-#   DOMAIN-SUFFIX,example.com -> .example.com
+# Rule format:
+#   example.com  -> Exact domain match
+#   +.example.com -> Root domain and all subdomains
+#   .example.com -> Subdomains only
 #
 # Notes:
-#   - .cloud.microsoft intentionally covers copilot.cloud.microsoft and
+#   - +.cloud.microsoft covers copilot.cloud.microsoft and
 #     Microsoft's broader cloud.microsoft Copilot endpoint family.
-#   - .githubcopilot.com covers plan-specific Copilot subdomains.
+#   - +.githubcopilot.com covers the root domain and
+#     plan-specific Copilot subdomains.
 #   - GitHub Copilot cloud-session WebSocket hosts are listed as exact domains.
 #   - General GitHub login/UI/static domains are omitted because the existing
 #     GitHub rule set already handles them.
@@ -33,79 +35,78 @@
 #     Microsoft products, but are listed in Microsoft's Copilot endpoint
 #     guidance.
 #
-# All entries below are Mihomo domain rules, suitable for domain MRS conversion.
+# All entries below use Mihomo native domain rule syntax.
 
 payload:
   # =========================================================
   # Microsoft Copilot - current service entry point
   # =========================================================
-  - 'full:copilot.cloud.microsoft'
-  - '.cloud.microsoft'
+  - '+.cloud.microsoft'
 
   # Legacy / consumer Copilot web service
-  - 'full:copilot.microsoft.com'
-  - 'full:sydney.bing.com'
+  - copilot.microsoft.com
+  - sydney.bing.com
 
   # =========================================================
   # Microsoft Copilot - app update and configuration
   # =========================================================
-  - 'full:msedge.api.cdp.microsoft.com'
-  - 'full:config.edge.skype.com'
+  - msedge.api.cdp.microsoft.com
+  - config.edge.skype.com
 
   # Microsoft Copilot app download hosts
-  - 'full:msedge.f.tlu.dl.delivery.mp.microsoft.com'
-  - 'full:msedge.f.dl.delivery.mp.microsoft.com'
-  - 'full:msedge.b.tlu.dl.delivery.mp.microsoft.com'
-  - 'full:msedge.b.dl.delivery.mp.microsoft.com'
-  - 'full:msedge.sf.tlu.dl.delivery.mp.microsoft.com'
-  - 'full:msedge.sf.dl.delivery.mp.microsoft.com'
-  - 'full:msedge.sb.tlu.dl.delivery.mp.microsoft.com'
-  - 'full:msedge.sb.dl.delivery.mp.microsoft.com'
+  - msedge.f.tlu.dl.delivery.mp.microsoft.com
+  - msedge.f.dl.delivery.mp.microsoft.com
+  - msedge.b.tlu.dl.delivery.mp.microsoft.com
+  - msedge.b.dl.delivery.mp.microsoft.com
+  - msedge.sf.tlu.dl.delivery.mp.microsoft.com
+  - msedge.sf.dl.delivery.mp.microsoft.com
+  - msedge.sb.tlu.dl.delivery.mp.microsoft.com
+  - msedge.sb.dl.delivery.mp.microsoft.com
 
   # =========================================================
   # Microsoft Copilot - sign-in and profile dependencies
   # Some endpoints are shared Microsoft identity / Microsoft 365 services.
   # =========================================================
-  - 'full:login.live.com'
-  - 'full:login.microsoftonline.com'
-  - 'full:login.microsoft.com'
-  - 'full:login.windows.net'
-  - 'full:odc.officeapps.live.com'
-  - 'full:graph.microsoft.com'
-  - 'full:substrate.office.com'
-  - 'full:privacy.microsoft.com'
-  - 'full:cdn.odc.officeapps.live.com'
-  - 'full:logincdn.msauth.net'
+  - login.live.com
+  - login.microsoftonline.com
+  - login.microsoft.com
+  - login.windows.net
+  - odc.officeapps.live.com
+  - graph.microsoft.com
+  - substrate.office.com
+  - privacy.microsoft.com
+  - cdn.odc.officeapps.live.com
+  - logincdn.msauth.net
 
   # =========================================================
   # GitHub Copilot - dedicated service endpoints
   # =========================================================
-  - '.githubcopilot.com'
-  - 'full:copilot-proxy.githubusercontent.com'
-  - 'full:copilot-telemetry.githubusercontent.com'
-  - 'full:origin-tracker.githubusercontent.com'
-  - 'full:default.exp-tas.com'
-  - 'full:collector.github.com'
-  - 'full:copilot-reports.github.com'
+  - '+.githubcopilot.com'
+  - copilot-proxy.githubusercontent.com
+  - copilot-telemetry.githubusercontent.com
+  - origin-tracker.githubusercontent.com
+  - default.exp-tas.com
+  - collector.github.com
+  - copilot-reports.github.com
 
   # =========================================================
   # GitHub Copilot - cloud session WebSocket endpoints
   # Exact hosts documented by GitHub. Requires WSS over TCP/443.
   # =========================================================
-  - 'full:production-copilot-host-centralus.webpubsub.azure.com'
-  - 'full:production-copilot-host-centralus-02.webpubsub.azure.com'
-  - 'full:production-copilot-host-eastasia.webpubsub.azure.com'
-  - 'full:production-copilot-host-austriaeast.webpubsub.azure.com'
-  - 'full:production-copilot-host-westus.webpubsub.azure.com'
-  - 'full:production-copilot-host-westus3.webpubsub.azure.com'
-  - 'full:production-copilot-host.webpubsub.azure.com'
+  - production-copilot-host-centralus.webpubsub.azure.com
+  - production-copilot-host-centralus-02.webpubsub.azure.com
+  - production-copilot-host-eastasia.webpubsub.azure.com
+  - production-copilot-host-austriaeast.webpubsub.azure.com
+  - production-copilot-host-westus.webpubsub.azure.com
+  - production-copilot-host-westus3.webpubsub.azure.com
+  - production-copilot-host.webpubsub.azure.com
 
   # =========================================================
   # OPTIONAL - Microsoft 365 Copilot WebSocket support
   # Microsoft's guidance lists *.office.com for Microsoft 365 Copilot WSS.
   # Left disabled because the existing Microsoft rules should cover it.
   # =========================================================
-  # - '.office.com'
+  # - .office.com
 
   # =========================================================
   # OPTIONAL - GitHub Copilot editor/client dependencies
