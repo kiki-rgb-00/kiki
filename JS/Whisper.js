@@ -1131,44 +1131,13 @@ function main(config) {
 
   fixed["rule-providers"] = {
 
-    "Apple_Domain": {
+    "AWAvenue_Domain": {
       "type": "http",
       "behavior": "domain",
       "format": "mrs",
       "interval": 86400,
-      "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/apple.mrs"
+      "url": "https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/Filters/AWAvenue-Ads-Rule-Clash-No.Unwelcome.mrs"
     },
-
-    "iCloud": {
-      "type": "http",
-      "behavior": "domain",
-      "format": "mrs",
-      "interval": 86400,
-      "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/icloud.mrs"
-    },
-
-    "Advertising": {
-      "type": "http",
-      "behavior": "classical",
-      "format": "yaml",
-      "interval": 86400,
-      "url": "https://magicrule.pages.dev/data/_shared/artifacts/Advertising_classical-rest_4cbe8ce66543d1b4.yaml"
-    },
-    "Advertising_Domain": {
-      "type": "http",
-      "behavior": "domain",
-      "format": "mrs",
-      "interval": 86400,
-      "url": "https://magicrule.pages.dev/data/_shared/artifacts/Advertising_domain-mrs_8ac20dd3ffdba08d.mrs"
-    },
-    "Advertising_iP": {
-      "type": "http",
-      "behavior": "ipcidr",
-      "format": "mrs",
-      "interval": 86400,
-      "url": "https://magicrule.pages.dev/data/_shared/artifacts/Advertising_ipcidr-mrs_987068ba16404730.mrs"
-    },
-
     "ACL4SSR_BanAD": {
       "type": "http",
       "behavior": "domain",
@@ -1176,7 +1145,48 @@ function main(config) {
       "interval": 86400,
       "url": "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/mrs/BanAD_domain.mrs"
     },
-
+    "ACL4SSR_BanEasyListChina": {
+      "type": "http",
+      "behavior": "domain",
+      "format": "mrs",
+      "interval": 86400,
+      "url": "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/mrs/BanEasyListChina_domain.mrs"
+    },
+    "ACL4SSR_BanEasyListChina_IP": {
+      "type": "http",
+      "behavior": "ipcidr",
+      "format": "mrs",
+      "interval": 86400,
+      "url": "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/mrs/BanEasyListChina_ip.mrs"
+    },
+    "ACL4SSR_BanEasyList": {
+      "type": "http",
+      "behavior": "domain",
+      "format": "mrs",
+      "interval": 86400,
+      "url": "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/mrs/BanEasyList_domain.mrs"
+    },
+    "ACL4SSR_BanEasyList_IP": {
+      "type": "http",
+      "behavior": "ipcidr",
+      "format": "mrs",
+      "interval": 86400,
+      "url": "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/mrs/BanEasyList_ip.mrs"
+    },
+    "ACL4SSR_BanEasyPrivacy": {
+      "type": "http",
+      "behavior": "domain",
+      "format": "mrs",
+      "interval": 86400,
+      "url": "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/mrs/BanEasyPrivacy_domain.mrs"
+    },
+    "ACL4SSR_BanEasyPrivacy_IP": {
+      "type": "http",
+      "behavior": "ipcidr",
+      "format": "mrs",
+      "interval": 86400,
+      "url": "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/mrs/BanEasyPrivacy_ip.mrs"
+    },
     "ACL4SSR_BanProgramAD": {
       "type": "http",
       "behavior": "domain",
@@ -1184,8 +1194,7 @@ function main(config) {
       "interval": 86400,
       "url": "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/mrs/BanProgramAD_domain.mrs"
     },
-
-    "ACL4SSR_BanProgramAD_iP": {
+    "ACL4SSR_BanProgramAD_IP": {
       "type": "http",
       "behavior": "ipcidr",
       "format": "mrs",
