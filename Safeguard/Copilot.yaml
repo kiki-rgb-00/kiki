@@ -77,11 +77,14 @@ payload:
   - privacy.microsoft.com
   - cdn.odc.officeapps.live.com
   - logincdn.msauth.net
+  - copilot.cloud.microsoft
+  - .cloud.microsoft
 
   # =========================================================
   # GitHub Copilot - dedicated service endpoints
   # =========================================================
   - '+.githubcopilot.com'
+  - .githubcopilot.com
   - copilot-proxy.githubusercontent.com
   - copilot-telemetry.githubusercontent.com
   - origin-tracker.githubusercontent.com
