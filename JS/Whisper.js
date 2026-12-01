@@ -943,7 +943,6 @@ function main(config) {
     "IP-CIDR,17.57.144.0/22,Apple Push,no-resolve",
     "IP-CIDR,17.188.128.0/18,Apple Push,no-resolve",
     "IP-CIDR,17.188.20.0/23,Apple Push,no-resolve",
-
     "IP-CIDR6,2620:149:a44::/48,Apple Push,no-resolve",
     "IP-CIDR6,2403:300:a42::/48,Apple Push,no-resolve",
     "IP-CIDR6,2403:300:a51::/48,Apple Push,no-resolve",
@@ -951,7 +950,6 @@ function main(config) {
 
     //下方为广告规则集误拦截的规则
     "DOMAIN,hatch.metaaivm.com,Meta",
-    "DOMAIN-SUFFIX,ilce.alicdn.com,DIRECT",
     "DOMAIN-SUFFIX,geminiweb-pa.clients6.google.com,Gemini",
 
     //下方为各类规则集误匹配规则
