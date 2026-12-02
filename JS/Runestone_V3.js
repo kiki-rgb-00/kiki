@@ -823,10 +823,17 @@ function main(config) {
     "IP-CIDR,91.108.16.0/22,Telegram,no-resolve",
     "IP-CIDR,91.108.20.0/22,Telegram,no-resolve",
     "IP-CIDR,91.108.56.0/22,Telegram,no-resolve",
+    "IP-CIDR,91.105.192.0/23,Telegram,no-resolve",
     "IP-CIDR,149.154.160.0/20,Telegram,no-resolve",
+    "IP-CIDR,185.76.151.0/24,Telegram,no-resolve",
     "IP-CIDR6,2001:b28:f23d::/48,Telegram,no-resolve",
     "IP-CIDR6,2001:b28:f23f::/48,Telegram,no-resolve",
+    "IP-CIDR6,2001:b28:f23c::/48,Telegram,no-resolve",
     "IP-CIDR6,2001:67c:4e8::/48,Telegram,no-resolve",
+    "IP-CIDR6,2a0a:f280::/32,Telegram,no-resolve",
+    "IP-ASN,62041,Telegram",
+    "IP-ASN,62014,Telegram",
+    "IP-ASN,59930,Telegram",
 
     // LINE
     "RULE-SET,Line_Domain,LINE",
