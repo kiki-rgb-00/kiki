@@ -949,7 +949,6 @@ function main(config) {
     "IP-CIDR6,2a01:b740:a42::/48,Apple Push,no-resolve",
 
     //下方为广告规则集误拦截的规则
-    "DOMAIN,hatch.metaaivm.com,Meta",
     "DOMAIN-SUFFIX,geminiweb-pa.clients6.google.com,Gemini",
 
     //下方为各类规则集误匹配规则
