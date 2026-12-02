@@ -671,7 +671,6 @@ function main(config) {
     "IP-CIDR6,2a01:b740:a42::/48,Apple Push,no-resolve",
 
     //以下规则为规则集误匹配
-    "DOMAIN,hatch.metaaivm.com,Meta",
     "DOMAIN-SUFFIX,geminiweb-pa.clients6.google.com,Gemini",
     //以下规则为修正部分规则集的误匹配
 
