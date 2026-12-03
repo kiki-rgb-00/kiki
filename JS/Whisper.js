@@ -171,9 +171,17 @@ function main(config) {
         "https://dns.cloudflare.com/dns-query",
         "https://dns.google/dns-query"
       ],
+      
       //下方可根据需要设置节点域名专用DNS
       //部分机场会要求私有DNS复杂解析节点域名
-      //配置机场私有DNS时删除 null, 并按以下格式书写格式书写。
+      //配置机场私有DNS时删除 null, 并按以下格式书写。
+      /*
+      "proxy-server-nameserver-policy": {
+        "geosite:example": "https://dns.example.com/dns-query",
+        "+.节点域名.com": "https://机场私有DNS/dns-query",
+        "+.节点域名.net": "tls://1.1.1.1:853"
+      },
+      */
       "proxy-server-nameserver-policy": null,
 
       "proxy-server-nameserver": [
