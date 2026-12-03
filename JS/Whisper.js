@@ -177,9 +177,8 @@ function main(config) {
       //配置机场私有DNS时删除 null, 并按以下格式书写。
       /*
       "proxy-server-nameserver-policy": {
-        "geosite:example": "https://dns.example.com/dns-query",
-        "+.节点域名.com": "https://机场私有DNS/dns-query",
-        "+.节点域名.net": "tls://1.1.1.1:853"
+        "+.你的机场节点域名.com": "https://机场指定DNS/dns-query",
+        "+.你的节点域名.net": "tls://机场指定DNS:853"
       },
       */
       "proxy-server-nameserver-policy": null,
