@@ -137,7 +137,7 @@ function main(config) {
     "external-controller": "127.0.0.1:9090",
     "unified-delay": true,
     "tcp-concurrent": true,
-    //下方IPv6可根据需求调整
+    //下方IPv6可根据需求调整为true
     "ipv6": false,
 
     "tun": {
@@ -156,7 +156,7 @@ function main(config) {
       "enable": true,
       "respect-rules": true,
       "ipv6": false,
-      //可根据需要调整为true
+      //上下两处可根据需要调整为true
       "prefer-h3": false,
       "enhanced-mode": "fake-ip",
       "fake-ip-range": "198.18.0.1/16",
