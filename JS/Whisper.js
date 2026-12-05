@@ -138,7 +138,7 @@ function main(config) {
     "unified-delay": true,
     "tcp-concurrent": true,
     //下方IPv6可根据需求调整为false
-    "ipv6": true,
+    "ipv6": false,
     "geo-auto-update": true,
     "geo-update-interval": 24,
 
@@ -157,8 +157,8 @@ function main(config) {
     "dns": {
       "enable": true,
       "respect-rules": true,
-      "ipv6": true,
-      //下方可根据需要调整为true
+      "ipv6": false,
+      //可根据需要调整为true
       "prefer-h3": false,
       "enhanced-mode": "fake-ip",
       "fake-ip-range": "198.18.0.1/16",
