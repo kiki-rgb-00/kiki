@@ -1027,8 +1027,6 @@ function main(config) {
     "DOMAIN,rum.browser-intake-datadoghq.com,ChatGPT",
     "DOMAIN,challenges.cloudflare.com,ChatGPT",
     "DOMAIN-KEYWORD,openai,ChatGPT",
-    "IP-CIDR,64.23.132.171/32,ChatGPT",
-    "IP-ASN,20473,ChatGPT",
 
     // Google Gemini
     "RULE-SET,Gemini,Gemini",
@@ -1136,8 +1134,7 @@ function main(config) {
     "DOMAIN-SUFFIX,speedtestcustom.com,Speedtest",
 
     // 中国大陆
-    //"GEOSITE,CN,DIRECT",
-    "RULE-SET,ChinaMax_Domain,DIRECT",
+    "GEOSITE,CN,DIRECT",
     "GEOIP,CN,DIRECT",
 
     // 最终兜底
@@ -1234,14 +1231,6 @@ function main(config) {
       "format": "mrs",
       "interval": 86400,
       "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/icloud.mrs"
-    },
-
-    "ChinaMax_Domain": {
-      "type": "http",
-      "behavior": "domain",
-      "format": "mrs",
-      "interval": 86400,
-      "url": "https://raw.githubusercontent.com/kiki-rgb-00/kiki/main/MRS/ChinaMax_Domain.mrs"
     },
 
     "OpenAI_Domain": {
