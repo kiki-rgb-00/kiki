@@ -657,7 +657,6 @@ function main(config) {
     "DOMAIN-SUFFIX,push.apple.com,Apple Push",
     "DOMAIN-KEYWORD,push-apple.com.akadns.net,Apple Push",
     "DOMAIN-KEYWORD,apple.com.edgekey.net,Apple Push",
-    "DOMAIN-KEYWORD,push.apple,Apple Push",
 
     "IP-CIDR,17.249.0.0/16,Apple Push,no-resolve",
     "IP-CIDR,17.252.0.0/16,Apple Push,no-resolve",
@@ -737,8 +736,6 @@ function main(config) {
     "DOMAIN,rum.browser-intake-datadoghq.com,ChatGPT",
     "DOMAIN,challenges.cloudflare.com,ChatGPT",
     "DOMAIN-KEYWORD,openai,ChatGPT",
-    "IP-CIDR,64.23.132.171/32,ChatGPT",
-    "IP-ASN,20473,ChatGPT",
 
     // Gemini
     "RULE-SET,Gemini,Gemini",
