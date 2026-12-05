@@ -137,10 +137,8 @@ function main(config) {
     "external-controller": "127.0.0.1:9090",
     "unified-delay": true,
     "tcp-concurrent": true,
-    //下方IPv6可根据需求调整为false
+    //下方IPv6可根据需求调整
     "ipv6": false,
-    "geo-auto-update": true,
-    "geo-update-interval": 24,
 
     "tun": {
       "enable": true,
