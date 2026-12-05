@@ -2,9 +2,14 @@
 # AUTHOR: OpenAI
 # DESCRIPTION: Douyin and related mainland China ByteDance services
 # BEHAVIOR: domain
-# DOMAIN: 268
+# DOMAIN: 271
 
 payload:
+  # ----------Accurate domain name----------
+  - 'zlink.ugsdk.cn'
+  - 'lf26-font-sign.bytehwm.com'
+  - 'render.ecombdpage.com'
+  # ----------------------------------------
   - '+.zjcdn.com'
   - '+.activity-wbsj.com'
   - '+.aihst8.com'
