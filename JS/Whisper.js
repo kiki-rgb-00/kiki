@@ -139,6 +139,8 @@ function main(config) {
     "tcp-concurrent": true,
     //下方IPv6可根据需求调整为false
     "ipv6": true,
+    "geo-auto-update": true,
+    "geo-update-interval": 24,
 
     "tun": {
       "enable": true,
