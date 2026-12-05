@@ -214,12 +214,8 @@ function main(config) {
         "doh.pub": [
           "1.12.12.12",
           "120.53.53.53"
-        ],
-
-        "rule-set:ChinaMax_Domain": [
-          "https://dns.alidns.com/dns-query",
-          "https://doh.pub/dns-query"
         ]
+
       },
 
       "fallback": [
@@ -237,7 +233,6 @@ function main(config) {
       },
 
       "fake-ip-filter": [
-        "rule-set:ChinaMax_Domain",
         "*.lan",
         "*.local",
         "localhost",
