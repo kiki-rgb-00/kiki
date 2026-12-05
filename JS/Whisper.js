@@ -1066,7 +1066,6 @@ function main(config) {
     // GitHub
     "RULE-SET,GitHub_Domain,Github",
     "DOMAIN-SUFFIX,github.com,Github",
-    "DOMAIN-SUFFIX,raw.githubusercontent.com,Github",
 
     // Microsoft / Copilot
     "DOMAIN,res.public.onecdn.static.microsoft,Microsoft",
