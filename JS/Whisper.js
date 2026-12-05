@@ -949,7 +949,6 @@ function main(config) {
     "DOMAIN-SUFFIX,push.apple.com,Apple Push",
     "DOMAIN-KEYWORD,push-apple.com.akadns.net,Apple Push",
     "DOMAIN-KEYWORD,apple.com.edgekey.net,Apple Push",
-    "DOMAIN-KEYWORD,push.apple,Apple Push",
     "IP-CIDR,17.249.0.0/16,Apple Push,no-resolve",
     "IP-CIDR,17.252.0.0/16,Apple Push,no-resolve",
     "IP-CIDR,17.57.144.0/22,Apple Push,no-resolve",
@@ -1135,7 +1134,7 @@ function main(config) {
     "DOMAIN-SUFFIX,speedtestcustom.com,Speedtest",
 
     // 中国大陆
-    "GEOSITE,CN,DIRECT",
+    "RULE-SET,ChinaMax_Domain,DIRECT",
     "GEOIP,CN,DIRECT",
 
     // 最终兜底
@@ -1217,6 +1216,14 @@ function main(config) {
       "format": "mrs",
       "interval": 86400,
       "url": "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/mrs/BanProgramAD_ip.mrs"
+    },
+
+    "ChinaMax_Domain": {
+      "type": "http",
+      "behavior": "domain",
+      "format": "mrs",
+      "interval": 86400,
+      "url": "https://raw.githubusercontent.com/kiki-rgb-00/kiki/main/MRS/ChinaMax_Domain.mrs"
     },
 
     "Apple_Domain": {
