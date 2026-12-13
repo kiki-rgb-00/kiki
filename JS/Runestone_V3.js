@@ -843,6 +843,7 @@ function main(config) {
     "DOMAIN-SUFFIX,speedtestcustom.com,Speedtest",
 
     // 中国大陆
+    "RULE-SET,ByteDance_CN_Domain,DIRECT",
     "RULE-SET,ChinaMax_Domain,DIRECT",
     "GEOIP,CN,DIRECT,no-resolve",
 
@@ -1117,6 +1118,14 @@ function main(config) {
       "format": "mrs",
       "interval": 86400,
       "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/github.mrs"
+    },
+
+    "ByteDance_CN_Domain": {
+      "type": "http",
+      "behavior": "domain",
+      "format": "mrs",
+      "interval": 86400,
+      "url": "https://raw.githubusercontent.com/kiki-rgb-00/kiki/refs/heads/main/MRS/ByteDance_CN_Domain.mrs"
     },
 
     "Emby": {
