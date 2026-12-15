@@ -309,6 +309,23 @@ jobs:
             MRS/Google_Domain.mrs
 
       # =========================
+      # China Banks & Payment
+      # Source: kiki-rgb-00/kiki
+      # =========================
+
+      - name: Download China Banks Payment Rules
+        run: |
+          wget -O .tmp/rules/China_Banks_Payment.yaml \
+            https://raw.githubusercontent.com/kiki-rgb-00/kiki/refs/heads/main/Safeguard/China_Banks_Payment.yaml
+
+      - name: Convert China Banks Payment Rules
+        run: |
+          ./mihomo convert-ruleset \
+            domain yaml \
+            .tmp/rules/China_Banks_Payment.yaml \
+            MRS/China_Banks_Payment.mrs
+
+      # =========================
       # Remove temporary build files
       # =========================
 
