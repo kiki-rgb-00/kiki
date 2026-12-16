@@ -1169,14 +1169,6 @@ function main(config) {
     };
   });
 
-  const choices = [
-    "🇯🇵 JP-Auto",
-    "🇸🇬 SG-Auto",
-    ...existingRegionalAutos,
-    "🖥️ All-Nodes",
-    ...globalFallbackChoices
-  ];
-
   const serviceIcons = {
     Pixiv: "https://www.google.com/s2/favicons?domain=www.pixiv.net&sz=128",
     LinkedIn: "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/linkedin.png"
@@ -1186,11 +1178,7 @@ function main(config) {
     name,
     type: "select",
     icon: serviceIcons[name],
-    proxies: [...new Set(choices)].filter(n =>
-      n === "🖥️ All-Nodes" ||
-      existingRegionalAutos.includes(n) ||
-      globalFallbackChoices.includes(n)
-    )
+    proxies: serviceProxyChoices.slice()
   }));
 
   const afterSpeedtest =
