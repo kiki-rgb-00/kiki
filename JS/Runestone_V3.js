@@ -586,8 +586,6 @@ function main(config) {
 
   if (proxyGate) {
     proxyGate.proxies = [
-      "🌍 Global-Fallback",
-      "🌍 Global-Auto",
       ...globalFallbackChoices,
       ...existingRegionalAutos,
       "🖥️ All-Nodes",
