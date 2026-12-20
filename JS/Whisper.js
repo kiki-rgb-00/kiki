@@ -1002,7 +1002,7 @@ function main(config) {
     "RULE-SET,Disney_Domain,Disney+",
 
     // Emby
-    "RULE-SET,Emby,Emby",
+    "RULE-SET,Emby_Domain,Emby",
 
     // Spotify
     "RULE-SET,Spotify_Domain,Spotify",
@@ -1030,7 +1030,7 @@ function main(config) {
     "DOMAIN-KEYWORD,openai,ChatGPT",
 
     // Google Gemini
-    "RULE-SET,Gemini,Gemini",
+    "RULE-SET,Gemini_Domain,Gemini",
     "DOMAIN-SUFFIX,gemini.googleusercontent.com,Gemini",
 
     // Anthropic Claude
@@ -1044,7 +1044,7 @@ function main(config) {
     "RULE-SET,Grok_Domain,Grok",
 
     // Meta
-    "RULE-SET,Facebook,Meta",
+    "RULE-SET,Facebook_Domain,Meta",
     "RULE-SET,Meta_Domain,Meta",
     "RULE-SET,Instagram_Domain,Meta",
     "RULE-SET,WhatsApp_Domain,Meta",
@@ -1071,7 +1071,7 @@ function main(config) {
     // Microsoft / Copilot
     "DOMAIN,res.public.onecdn.static.microsoft,Microsoft",
     "RULE-SET,Copilot_Domain,Microsoft",
-    "RULE-SET,Microsoft,Microsoft",
+    "RULE-SET,Microsoft_Domain,Microsoft",
 
     // iCloud
     "DOMAIN,mask.icloud.com,iCloud",
@@ -1082,7 +1082,7 @@ function main(config) {
     "DOMAIN,metrics.icloud.com,iCloud",
     "DOMAIN-SUFFIX,apple-dns.net,iCloud",
     "DOMAIN-KEYWORD,icloud.com.akadns.net,iCloud",
-    "RULE-SET,iCloud,iCloud",
+    "RULE-SET,iCloud_Domain,iCloud",
 
     // Apple
     "RULE-SET,Apple_Domain,Apple",
@@ -1233,7 +1233,7 @@ function main(config) {
       "interval": 86400,
       "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/apple.mrs"
     },
-    "iCloud": {
+    "iCloud_Domain": {
       "type": "http",
       "behavior": "domain",
       "format": "mrs",
@@ -1257,7 +1257,7 @@ function main(config) {
       "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/anthropic.mrs"
     },
 
-    "Gemini": {
+    "Gemini_Domain": {
       "type": "http",
       "behavior": "domain",
       "format": "mrs",
@@ -1313,7 +1313,7 @@ function main(config) {
       "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/tiktok.mrs"
     },
 
-    "Microsoft": {
+    "Microsoft_Domain": {
       "type": "http",
       "behavior": "domain",
       "format": "mrs",
@@ -1329,7 +1329,7 @@ function main(config) {
       "url": "https://raw.githubusercontent.com/kiki-rgb-00/kiki/refs/heads/main/MRS/Copilot_Domain.mrs"
     },
 
-    "Facebook": {
+    "Facebook_Domain": {
       "type": "http",
       "behavior": "domain",
       "format": "mrs",
@@ -1417,7 +1417,7 @@ function main(config) {
       "url": "https://raw.githubusercontent.com/kiki-rgb-00/kiki/refs/heads/main/MRS/ByteDance_CN_Domain.mrs"
     },
 
-    "Emby": {
+    "Emby_Domain": {
       "type": "http",
       "behavior": "domain",
       "format": "mrs",
