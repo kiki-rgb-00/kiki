@@ -238,6 +238,7 @@ function main(config) {
 
       "fake-ip-filter": [
         "rule-set:ChinaMax_Domain",
+        "rule-set:ByteDance_CN_Domain",
         "*.lan",
         "*.local",
         "localhost",
