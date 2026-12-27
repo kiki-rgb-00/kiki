@@ -793,6 +793,20 @@ function main(config) {
       name: "🇲🇾 MY",
       filter: /([\[]MY[\]]|^MY$|Malaysia|Malaysian|\bMY\b|马来西亚|馬來西亞|吉隆坡|🇲🇾)/i,
       icon: "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Auto.png"
+    },
+
+    {
+      key: "AR",
+      name: "🇦🇷 AR",
+      filter: /([\[]AR[\]]|^AR$|\bAR\b|Argentina|Argentine|阿根廷|布宜诺斯艾利斯|Buenos[ _-]?Aires|🇦🇷)/i,
+      icon: "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Auto.png"
+    },
+
+    {
+      key: "TR",
+      name: "🇹🇷 TR",
+      filter: /([\[]TR[\]]|^TR$|\bTR\b|Turkey|Türkiye|Turkiye|Turkish|土耳其|伊斯坦布尔|伊斯坦堡|Istanbul|🇹🇷)/i,
+      icon: "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Auto.png"
     }
   ];
 
