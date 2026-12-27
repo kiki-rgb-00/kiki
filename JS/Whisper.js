@@ -782,6 +782,27 @@ function main(config) {
     },
 
     {
+      key: "BR",
+      name: "🇧🇷 BR",
+      filter: /([\[]BR[\]]|^BR$|\bBR\b|Brazil|Brasil|Brazilian|巴西|圣保罗|聖保羅|里约热内卢|里約熱內盧|Sao[ _-]?Paulo|Rio[ _-]?de[ _-]?Janeiro|🇧🇷)/i,
+      icon: "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Auto.png"
+    },
+
+    {
+      key: "NZ",
+      name: "🇳🇿 NZ",
+      filter: /([\[]NZ[\]]|^NZ$|\bNZ\b|New[ _-]?Zealand|Kiwi|新西兰|紐西蘭|奥克兰|奧克蘭|惠灵顿|惠靈頓|Auckland|Wellington|🇳🇿)/i,
+      icon: "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Auto.png"
+    },
+
+    {
+      key: "TH",
+      name: "🇹🇭 TH",
+      filter: /([\[]TH[\]]|^TH$|\bTH\b|Thailand|Thai|泰国|泰國|曼谷|清迈|清邁|普吉岛|普吉島|Bangkok|Chiang[ _-]?Mai|Phuket|🇹🇭)/i,
+      icon: "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Auto.png"
+    },
+
+    {
       key: "VN",
       name: "🇻🇳 VN",
       filter: /([\[]VN[\]]|^VN$|Vietnam|Vietnamese|\bVN\b|越南|河内|河內|胡志明|🇻🇳)/i,
